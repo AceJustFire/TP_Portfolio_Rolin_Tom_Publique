@@ -12,7 +12,6 @@
 
 > *Note : Pensez à exporter le schéma de topologie depuis votre document Word et à le placer dans un dossier `images/` sur votre dépôt GitHub.*  
 > [Architecture 3 Couches TP1](images/topologie_tp1.png)
-`
 
 ### 1.1. Plan d'adressage des terminaux et passerelles HSRP (Architecture 2 Bâtiments)
 
